@@ -1,8 +1,8 @@
 #Roles
--Admin
--Host
--Passenger
--Client
+- Admin
+- Host
+- Passenger
+- Client
 
 #Models
 - User
