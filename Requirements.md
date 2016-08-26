@@ -1,6 +1,6 @@
 Interactive portal for staff to plan, schedule, distrubute information to clients. Keep track of daily business within the portal while clients can pay bills online, download information about the country they are going to and upload documents required for travel.
 
-#Three Phase
+#Phases
 
 ## 1 - Building platform
 - Admin theme development
